@@ -1,13 +1,14 @@
-# Operation Nachtfalter
+# Project Y — Die acht Prüfungen
 
-Ein eigenständiges Mystery-Escape-Spiel mit fünf Missionen.
+Überarbeitete, deutlich anspruchsvollere Variante mit Deduktion, Wahrscheinlichkeit, Wissenschaft, Sprache, Mustererkennung und strategischem Denken.
 
-## Verbesserungen
+## Spielumfang
 
-- Mission 3 enthält keine vorweggenommenen Lösungen und erfordert das Ableiten der dritten Position.
-- Mission 4 fordert den Code aus den geraden Lampenzahlen in Blinkreihenfolge: `824`.
-- Jede Mission bietet einen Button „Lösung anzeigen“.
-- Richtige Antworten werden bestätigt und sichtbar als gelöst markiert.
-- Der Fortschritt wird lokal im Browser gespeichert.
+- Acht mehrere-stufige Prüfungen
+- Mehrfachwahl mit plausiblen Ablenkungen
+- Hinweise, vollständige Lösungen und Erklärungstext
+- Sofortige Erfolgsbestätigung
+- Fortschrittsspeicherung im Browser
+- Finale Zeichenfolge zur Kombination
 
-Hinweise und Lösungen sind vollständig in der Benutzeroberfläche verfügbar.
+Hinweis: Die Aufgaben sind als eigenständige, nicht kopierte Quizaufgaben konzipiert.
