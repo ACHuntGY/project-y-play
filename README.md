@@ -1,15 +1,13 @@
-# Operation Nachtfalter — Das Archiv unter dem Eis
+# Operation Nachtfalter
 
-Eine eigenständige, deutschsprachige zweite Version des Mystery-Escape-Spiels. Das Spiel läuft vollständig im Browser und benötigt keine externen Bibliotheken oder Bilddateien.
+Ein eigenständiges Mystery-Escape-Spiel mit fünf Missionen.
 
-## Lokal starten
+## Verbesserungen
 
-`index.html` in einem aktuellen Browser öffnen.
+- Mission 3 enthält keine vorweggenommenen Lösungen und erfordert das Ableiten der dritten Position.
+- Mission 4 fordert den Code aus den geraden Lampenzahlen in Blinkreihenfolge: `824`.
+- Jede Mission bietet einen Button „Lösung anzeigen“.
+- Richtige Antworten werden bestätigt und sichtbar als gelöst markiert.
+- Der Fortschritt wird lokal im Browser gespeichert.
 
-## GitHub Pages aktivieren
-
-Im Repository **Settings → Pages** öffnen, unter **Build and deployment** als Quelle **Deploy from a branch** wählen, Branch `main` und Ordner `/ (root)` auswählen und speichern. Danach ist die Seite üblicherweise unter `https://achuntgy.github.io/project-y-play/` erreichbar.
-
-## Inhalt
-
-Fünf aufeinander aufbauende Rätsel mit Hinweisen, Fortschrittsanzeige und Abschlusssequenz. Alle Grafiken sind direkt in der HTML-Datei eingebettet.
+Hinweise und Lösungen sind vollständig in der Benutzeroberfläche verfügbar.
